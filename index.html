@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital Clocks — Time Zones</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Digital Clocks — Multiple Time Zones</h1>
+
+    <section class="controls">
+      <label for="tz-select">Add a timezone:</label>
+      <select id="tz-select"></select>
+      <input id="tz-custom" placeholder="Or type IANA timezone (e.g. Pacific/Auckland)">
+      <button id="add-btn">Add</button>
+    </section>
+
+    <section id="clocks" class="clocks" aria-live="polite">
+      <!-- Clocks will be added here -->
+    </section>
+
+    <footer>
+      <p>Local timezone detected: <span id="local-tz"></span></p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
